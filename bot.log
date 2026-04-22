@@ -1,0 +1,11 @@
+2026-04-22 12:53:34,400 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776842613371, 'signature': 'bd30a2b3baa8a1b7caacf3795076eb2201cd39276f5b3af75c558dc73bc62098'}
+2026-04-22 12:53:34,400 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-22 12:59:20,745 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776842960284, 'signature': '85c4c37cf521ff6bc43cd28d97c9b43057be6ae32b266332fd913cafbccce2e0'}
+2026-04-22 12:59:20,757 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-22 14:27:22,664 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776848241808, 'signature': '743bd0a8722385231d824d91a0624e3831951ccea59154c51a6e8cce8c9217f0'}
+2026-04-22 14:27:22,667 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-22 14:29:06,965 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'timestamp': 1776848346529, 'price': 60000.0, 'timeInForce': 'GTC', 'signature': 'ab723eddfffc5800a028eedae071b093749c39456614f0993404c68dad5ab654'}
+2026-04-22 14:29:06,965 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-22 14:31:18,696 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1776848478163, 'signature': '70fc2e0851bd19de922dd78ea7f15fa0ebe98a793362f5580dae107ca9be65f1'}
+2026-04-22 14:31:18,697 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-22 14:34:43,423 - ERROR - Error: Expecting value: line 1 column 1 (char 0)
