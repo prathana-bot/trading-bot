@@ -41,6 +41,17 @@ The project was developed as an **internship assignment** to demonstrate practic
 ## 📂 Project Structure
 
 ```text
+## ⚙️ Installation
+
+### 1. Clone the repository
+git clone https://github.com/prathana-ds/trading-bot.git
+cd trading-bot
+### 2. Install the required dependencies
+pip install -r requirements.txt
+
+
+
+
 trading-bot/
 │
 ├── trading_bot.py      # Main trading bot program
